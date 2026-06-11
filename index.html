@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Distrito de Calzado San Francisco · Bucaramanga</title>
+  <meta name="description" content="Más de 25 años de tradición artesanal en cuero y calzado en el Barrio San Francisco, Bucaramanga, Santander, Colombia." />
+
+  <!-- Google Fonts: Playfair Display (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ 1. NAV ============ -->
+  <nav id="nav" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="Distrito de Calzado San Francisco - Inicio">
+        <!-- inline SVG shoe silhouette -->
+        <svg class="brand-icon" viewBox="0 0 64 32" width="34" height="20" aria-hidden="true" focusable="false">
+          <path d="M2 22c4 0 7-1 10-3 4-3 8-9 13-9 3 0 4 2 7 3 4 1 9 1 14 2 6 1 11 3 14 6 2 2 2 5-1 6-3 1-9 1-16 1H6c-3 0-4-2-4-4v-2z" fill="currentColor"/>
+          <path d="M2 26h58" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">San Francisco</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#distrito">El Distrito</a></li>
+        <li><a href="#festival">Festival</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ 2. HERO ============ -->
+  <section id="hero" class="hero">
+    <!-- Image source: Unsplash query "leather craftsman artisan workshop hands" -->
+    <img class="hero-bg-img" src="img/hero.jpg" alt="Manos de un artesano trabajando el cuero en su taller" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow eyebrow-light" data-aos>Barrio San Francisco · Bucaramanga, Colombia</p>
+      <h1 class="hero-title" data-aos>
+        Hecho a mano.<br />
+        <em>Hecho en Bucaramanga.</em>
+      </h1>
+      <p class="hero-sub" data-aos>
+        Más de 25 años de tradición artesanal en cuero y calzado,
+        reunidos en el corazón de Santander.
+      </p>
+      <a href="#productos" class="btn btn-primary" data-aos>Explorar el Distrito</a>
+    </div>
+    <div class="stitch-divider stitch-bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ 3. STATS ============ -->
+  <section id="stats" class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat" data-aos>
+          <span class="stat-num">88</span>
+          <span class="stat-label">empresas en el clúster</span>
+        </div>
+        <div class="stat" data-aos>
+          <span class="stat-num">1.116</span>
+          <span class="stat-label">empleos directos</span>
+        </div>
+        <div class="stat" data-aos>
+          <span class="stat-num">$124.353M</span>
+          <span class="stat-label">en ventas en 2024</span>
+        </div>
+        <div class="stat" data-aos>
+          <span class="stat-num">2&deg;</span>
+          <span class="stat-label">productor de calzado en Colombia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. PRODUCTOS ============ -->
+  <section id="productos" class="productos">
+    <div class="container">
+      <p class="eyebrow" data-aos>Lo que se fabrica aquí</p>
+      <h2 class="section-title" data-aos>Categorías del Distrito</h2>
+
+      <div class="cards-grid">
+        <article class="card" data-aos>
+          <div class="card-img-wrap">
+            <!-- Image source: Unsplash query "handmade leather shoes artisan Colombia" -->
+            <img src="img/zapatos.jpg" alt="Zapatos de cuero hechos a mano" />
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Calzado</h3>
+            <p>Zapatos, botas y sandalias fabricados artesanalmente con cuero de primera calidad.</p>
+          </div>
+        </article>
+
+        <article class="card" data-aos>
+          <div class="card-img-wrap">
+            <!-- Image source: Unsplash query "leather bag handbag artisan handmade" -->
+            <img src="img/maroquineria.jpg" alt="Bolsos y accesorios de cuero hechos a mano" />
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Marroquinería</h3>
+            <p>Bolsos, billeteras y accesorios en cuero con acabados de lujo y precisión artesanal.</p>
+          </div>
+        </article>
+
+        <article class="card" data-aos>
+          <div class="card-img-wrap card-img-pattern" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3 class="card-title">Insumos y Manufactura</h3>
+            <p>Suelas, tacones, hilos y toda la cadena productiva del cuero santandereano.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. EL DISTRITO ============ -->
+  <section id="distrito" class="distrito">
+    <div class="container distrito-grid">
+      <div class="distrito-text" data-aos>
+        <p class="eyebrow">Donde late la tradición</p>
+        <h2 class="section-title">Barrio San Francisco</h2>
+        <p>
+          En la Cra. 22, entre Calles 18 y 21, se concentra uno de los corazones
+          productivos de Bucaramanga. Más de 200 locales activos forman un distrito
+          vivo donde el oficio del cuero pasa de generación en generación.
+        </p>
+        <p>
+          Se estima que más de 70.000 familias en Santander dependen, directa o
+          indirectamente, de esta industria que combina herencia artesanal con
+          ambición de futuro.
+        </p>
+        <a href="#festival" class="btn btn-outline">Conocer el Festival</a>
+      </div>
+
+      <ol class="timeline" data-aos>
+        <li class="timeline-item">
+          <span class="t-dot" aria-hidden="true"></span>
+          <span class="t-key">Más de 25 años</span>
+          <span class="t-desc">de tradición zapatera en Bucaramanga</span>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot" aria-hidden="true"></span>
+          <span class="t-key">200+ locales</span>
+          <span class="t-desc">activos en el Barrio San Francisco</span>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot" aria-hidden="true"></span>
+          <span class="t-key">Festival Anual</span>
+          <span class="t-desc">del Calzado y Marroquinería</span>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot" aria-hidden="true"></span>
+          <span class="t-key">IMEBU · INNpulsa</span>
+          <span class="t-desc">apoyo institucional local y nacional</span>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot" aria-hidden="true"></span>
+          <span class="t-key">2026</span>
+          <span class="t-desc">Hoja de ruta internacional — Global Business Summit</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 6. FESTIVAL ============ -->
+  <section id="festival" class="festival">
+    <div class="stitch-divider stitch-top" aria-hidden="true"></div>
+    <!-- Image source: Unsplash query "street market artisan fair Colombia" -->
+    <img class="festival-bg-img" src="img/festival.jpg" alt="Feria artesanal en el Barrio San Francisco" />
+    <div class="festival-overlay"></div>
+    <div class="festival-content">
+      <p class="eyebrow eyebrow-light" data-aos>Cada año, en el Barrio San Francisco</p>
+      <h2 class="festival-title" data-aos><em>El barrio se convierte en pasarela.</em></h2>
+      <p class="festival-desc" data-aos>
+        Colecciones nuevas, descuentos de fábrica, gastronomía santandereana y música
+        toman las calles durante el Festival del Calzado y la Marroquinería.
+      </p>
+      <a href="#contacto" class="btn btn-gold" data-aos>Conocer más</a>
+    </div>
+    <div class="stitch-divider stitch-bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ 7. FOOTER ============ -->
+  <footer id="contacto" class="footer">
+    <div class="container footer-inner">
+      <svg class="footer-icon" viewBox="0 0 64 32" width="44" height="24" aria-hidden="true" focusable="false">
+        <path d="M2 22c4 0 7-1 10-3 4-3 8-9 13-9 3 0 4 2 7 3 4 1 9 1 14 2 6 1 11 3 14 6 2 2 2 5-1 6-3 1-9 1-16 1H6c-3 0-4-2-4-4v-2z" fill="currentColor"/>
+        <path d="M2 26h58" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+      <p class="footer-name">Distrito de Calzado San Francisco — Bucaramanga, Santander</p>
+      <p class="footer-addr">Cra. 22 entre Calles 18 y 21, Barrio San Francisco</p>
+      <ul class="footer-links">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#festival">Festival</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <p class="footer-tagline"><em>Tradición zapatera que camina hacia el mundo.</em></p>
+      <p class="footer-copy">&copy; 2026 Distrito de Calzado San Francisco. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
